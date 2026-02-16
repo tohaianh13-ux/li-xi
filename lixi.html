@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Rút Thăm Lì Xì Tết 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #b71c1c;
+            color: white;
+        }
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        img {
+            width: 220px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+        button {
+            padding: 12px 24px;
+            font-size: 18px;
+            background-color: #ffeb3b;
+            color: #b71c1c;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #fdd835;
+        }
+        #ketqua {
+            margin-top: 25px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ffeb3b;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Chúc mừng năm mới 2026 🎉</h1>
+
+    <!-- Hình ảnh bao lì xì Tết hình con ngựa -->
+    <img src="https://copilot.microsoft.com/th/id/BCO.b738c9f5-f131-4159-b20c-d29ab202cd81.png" alt="Bao lì xì Tết con ngựa">
+
+    <button onclick="rutTham()">Rút Lì Xì</button>
+    <div id="ketqua"></div>
+
+    <script>
+        function rutTham() {
+            let menhGia = [];
+            for (let i = 50000; i <= 200000; i += 10000) {
+                menhGia.push(i);
+            }
+            let ketQua = menhGia[Math.floor(Math.random() * menhGia.length)];
+            document.getElementById("ketqua").innerText = 
+                "Bạn nhận được lì xì " + ketQua.toLocaleString("vi-VN") + " VNĐ 🎁";
+        }
+    </script>
+</body>
+</html>
